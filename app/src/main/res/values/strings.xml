@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deteksi Merokok</string>
+    <string name="back">Kembali</string>
+    <string name="settings">Pengaturan</string>
+    <string name="cancel">Batal</string>
+
+    <!-- Beranda -->
+    <string name="home_subtitle">Area Publik · On-Device</string>
+    <string name="offline">Offline</string>
+    <string name="threshold_short">Ambang %1$s</string>
+    <string name="demo_mode">Mode Demo</string>
+    <string name="menu_title">Menu Utama</string>
+    <string name="menu_hint">Pilih mode pemeriksaan</string>
+    <string name="menu_camera">Kamera</string>
+    <string name="menu_camera_desc">Pantau langsung dengan peringatan</string>
+    <string name="menu_gallery">Galeri</string>
+    <string name="menu_gallery_desc">Periksa foto JPG atau PNG</string>
+    <string name="menu_history">Riwayat</string>
+    <string name="menu_history_desc">Daftar kejadian terdeteksi</string>
+    <string name="menu_info">Info Model</string>
+    <string name="menu_info_desc">Akurasi, kecepatan &amp; batas</string>
+    <string name="note_title">Klasifikasi gambar, bukan penentu lokasi</string>
+    <string name="note_body">Model menilai satu bingkai foto secara utuh di perangkat tanpa mengirim gambar keluar dan tidak menggantikan pemeriksaan petugas.</string>
+
+    <!-- Kamera -->
+    <string name="cam_alert_title">Peringatan: Merokok Terdeteksi</string>
+    <string name="cam_alert_detail">Voting %1$d/%2$d frame · Jeda aktif %3$d dtk</string>
+    <string name="cam_metrics">%1$d ms · %2$s FPS</string>
+    <string name="cam_current">Prediksi Saat Ini</string>
+    <string name="confidence">Keyakinan</string>
+    <string name="label_smoking">Merokok</string>
+    <string name="label_not_smoking">Tidak merokok</string>
+    <string name="waiting">Menunggu</string>
+    <string name="cam_model_line">Model: %1$s</string>
+    <string name="cam_tflite">TFLite · 224×224</string>
+    <string name="threshold_title">Threshold Sensitivitas</string>
+    <string name="stop">Berhenti</string>
+    <string name="perm_title">Izin kamera diperlukan</string>
+    <string name="perm_body">Aplikasi memakai kamera untuk memeriksa secara langsung. Gambar tidak dikirim ke mana pun.</string>
+    <string name="perm_grant">Berikan Izin</string>
+    <string name="perm_open_settings">Buka Pengaturan</string>
+
+    <!-- Galeri -->
+    <string name="gallery_title">Hasil Galeri</string>
+    <string name="classification_result">Hasil Klasifikasi</string>
+    <string name="active_threshold">Ambang aktif: %1$s</string>
+    <string name="gallery_disclaimer">Indikasi berdasarkan klasifikasi seluruh gambar. Tidak menunjukkan lokasi rokok atau identitas individu.</string>
+    <string name="save_history">Simpan ke Riwayat</string>
+    <string name="saved">Tersimpan di Riwayat</string>
+    <string name="pick_another">Pilih Gambar Lain</string>
+    <string name="pick_image">Pilih Gambar</string>
+    <string name="gallery_empty">Belum ada gambar dipilih</string>
+    <string name="gallery_error">Gambar tidak dapat dibuka</string>
+
+    <!-- Riwayat -->
+    <string name="history_title">Riwayat</string>
+    <string name="export_csv">Ekspor CSV</string>
+    <string name="history_count">%1$d kejadian tersimpan lokal</string>
+    <string name="delete_all">Hapus Semua</string>
+    <string name="delete">Hapus</string>
+    <string name="source_camera">Kamera</string>
+    <string name="source_gallery">Galeri</string>
+    <string name="history_model">Model: %1$s</string>
+    <string name="history_privacy">Semua thumbnail tersimpan lokal di penyimpanan perangkat (Room) dan tidak pernah diunggah ke server.</string>
+    <string name="history_empty">Belum ada kejadian</string>
+    <string name="confirm_delete_all_title">Hapus semua riwayat?</string>
+    <string name="confirm_delete_all_body">Semua kejadian dan thumbnail akan dihapus dari perangkat.</string>
+    <string name="csv_done">Ekspor selesai</string>
+
+    <!-- Info Model -->
+    <string name="info_title">Info Model</string>
+    <string name="active_model">MODEL AKTIF</string>
+    <string name="placeholder_note">Angka masih placeholder sampai model hasil modifikasi selesai diuji.</string>
+    <string name="stat_accuracy">Akurasi Test</string>
+    <string name="stat_median">Median di HP</string>
+    <string name="stat_size">Ukuran File</string>
+    <string name="stat_input">Input Tensor</string>
+
+    <!-- TODO: perbarui seluruh isi tabel dan keterbatasan di bawah setelah model modifikasi selesai dan teruji -->
+    <string name="compare_title">Perbandingan Baseline vs Modifikasi</string>
+    <string name="col_aspect">Aspek</string>
+    <string name="col_baseline">Baseline</string>
+    <string name="col_modified">Modifikasi</string>
+    <string name="row_backbone">Backbone</string>
+    <string name="row_backbone_base">EfficientNetB3</string>
+    <string name="row_backbone_mod">MobileNetV3L</string>
+    <string name="row_aug">Augmentasi</string>
+    <string name="row_aug_base">Flip horizontal</string>
+    <string name="row_aug_mod">Flip, rotasi, zoom, kontras</string>
+    <string name="row_opt">Optimizer</string>
+    <string name="row_opt_base">Adamax 1e-3</string>
+    <string name="row_opt_mod">Adam 3e-4</string>
+    <string name="row_acc">Akurasi</string>
+    <string name="row_acc_base">89,7%</string>
+    <string name="row_acc_mod">88,4%</string>
+    <string name="row_size">Ukuran</string>
+    <string name="row_size_base">14,2 MB</string>
+    <string name="row_size_mod">4,8 MB</string>
+
+    <string name="limit_title">Keterbatasan Model</string>
+    <string name="limit_1">Klasifikasi seluruh gambar (bukan penentu lokasi rokok / bounding box).</string>
+    <string name="limit_2">Rokok kecil atau tertutup tangan berisiko terlewat; objek mirip rokok dapat memicu false alarm.</string>
+    <string name="limit_3">Akurasi test (~320 gambar) memiliki ketidakpastian ±3 poin dan kurang teruji pada cahaya sangat gelap.</string>
+    <string name="limit_4">Hasil bersifat indikasi, bukan bukti untuk menjatuhkan sanksi tanpa pemeriksaan manusia.</string>
+
+    <string name="credit_title">Kredit Sumber &amp; Lisensi</string>
+    <string name="credit_notebook_label">Notebook Sumber:</string>
+    <string name="credit_notebook">Kaggle abdallahwagih/smoking-detection-acc-89-6</string>
+    <string name="credit_dataset_label">Dataset:</string>
+    <string name="credit_dataset">Cigarette Smoker Detection (Kaggle)</string>
+    <string name="credit_atm_label">Pembaruan ATM:</string>
+    <string name="credit_atm">smoking_detection_ATM_updated.ipynb</string>
+
+    <!-- Pengaturan -->
+    <string name="sec_logic">Logika Keputusan &amp; Sensitivitas</string>
+    <string name="threshold_desc">Nilai lebih tinggi mengurangi false alarm namun bisa melewatkan rokok kecil.</string>
+    <string name="k_title">Minimal Frame Positif (K)</string>
+    <string name="k_desc">Dari N frame terakhir sebelum memicu peringatan</string>
+    <string name="n_title">Jendela Voting (N)</string>
+    <string name="n_desc">Jumlah total frame pada jendela geser</string>
+    <string name="cd_title">Jeda Peringatan (Cooldown)</string>
+    <string name="cd_desc">Detik tunggu sebelum peringatan baru</string>
+    <string name="sec_alert">Peringatan &amp; Tampilan</string>
+    <string name="vib_title">Getar saat terdeteksi</string>
+    <string name="vib_desc">Getaran singkat saat status menjadi merokok</string>
+    <string name="snd_title">Bunyi peringatan</string>
+    <string name="snd_desc">Putar nada singkat saat peringatan aktif</string>
+    <string name="metrics_title">Tampilkan metrik FPS/ms</string>
+    <string name="metrics_desc">Overlay kecepatan inferensi di layar kamera</string>
+    <string name="dark_title">Mode gelap ikuti sistem</string>
+    <string name="dark_desc">Ikuti tema terang atau gelap Android</string>
+    <string name="sec_model">Pilihan Model TFLite</string>
+    <string name="model_desc">Ganti model langsung tanpa restart aplikasi untuk demo perbandingan.</string>
+    <string name="model_line">%1$s MB · ~%2$d ms · Akurasi %3$s</string>
+    <string name="model_with_role">%1$s (%2$s)</string>
+    <string name="seconds_short">%1$ds</string>
+</resources>

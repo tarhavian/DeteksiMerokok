@@ -1,0 +1,10 @@
+{
+  "placeholder": true,
+  "displayName": "MobileNetV3Large",
+  "role": "Modifikasi",
+  "version": "v1.0.0",
+  "testAccuracy": 88.4,
+  "fileSizeMb": 4.8,
+  "medianLatencyMs": 68,
+  "inputDesc": "224×224 RGB"
+}

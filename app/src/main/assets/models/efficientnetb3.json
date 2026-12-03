@@ -1,0 +1,10 @@
+{
+  "placeholder": true,
+  "displayName": "EfficientNetB3",
+  "role": "Baseline ATM",
+  "version": "v1.0.0",
+  "testAccuracy": 89.7,
+  "fileSizeMb": 14.2,
+  "medianLatencyMs": 142,
+  "inputDesc": "224×224 RGB"
+}
